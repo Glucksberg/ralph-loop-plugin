@@ -1,0 +1,8 @@
+{
+  "name": "ralph-loop",
+  "description": "Continuous self-referential AI loops for iterative development. Implements the Ralph Wiggum technique - run Claude in a loop with the same prompt until task completion.",
+  "author": {
+    "name": "Markus Glucksberg",
+    "url": "https://github.com/mgluck"
+  }
+}

@@ -1,0 +1,13 @@
+# State files (generated at runtime)
+.claude/ralph-loop.local.md
+
+# Debug logs
+/tmp/ralph-loop-debug.log
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
